@@ -7,7 +7,7 @@
 
 ---
 
-## Multi-Container Application
+## MULTI-CONTAINER APP "Scalable Flask-Redis Application with Docker Compose and NGINX"
 
 This straightforward web application demonstrates **container orchestration with Docker and Docker Compose**, featuring three services:
 
